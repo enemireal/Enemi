@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enemi | Music, live shows & the band</title>
+  <meta name="description" content="Enemi is an alternative band from Monrovia, California. Listen to the music, watch live performances, and get in touch for booking.">
+  <meta name="theme-color" content="#11110f">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:title" content="Enemi">
+  <meta property="og:description" content="Alternative rock, R&B, and everything in between. From Monrovia, California.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/hero.jpg" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Enemi home"><img src="assets/enemi-logo.png" alt="Enemi" width="582" height="244"></a>
+    <span class="header-location">Monrovia, California</span>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">+</span></button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#music">Music</a><a href="#live">Live</a><a href="#about">The Band</a><a href="#shows">Shows</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-photo" src="assets/hero.jpg" alt="Enemi performing together in a garage" width="1086" height="724" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-center">
+        <h1 id="hero-title"><img src="assets/enemi-logo.png" alt="Enemi" width="582" height="244"></h1>
+        <p class="hero-tag">Alternative rock, R&B,<br class="mobile-break"> and everything in between.</p>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-actions"><a class="button button-solid" href="#music">Listen now</a><a class="button button-outline" href="#live">Watch live</a></div>
+      </div>
+    </section>
+
+    <section class="music section-wrap" id="music" aria-labelledby="music-title">
+      <div class="section-heading">
+        <h2 id="music-title">Music</h2>
+      </div>
+      <div class="release-grid">
+        <article class="release">
+          <button class="artwork-button" type="button" data-video="PS5AQ68ByJQ" data-title="Who r u? | Official audio" aria-label="Play Who r u? by Enemi">
+            <img src="assets/who-r-u.png" alt="Who r u? single artwork" width="1024" height="1021" loading="lazy">
+            <span class="artwork-tag">Single</span><span class="play-button" aria-hidden="true">▶</span>
+          </button>
+          <div class="release-info"><div><h3>Who r u?</h3><p>Enemi</p></div><a class="text-link" href="https://open.spotify.com/track/0Udqe2xW3BlQtytIdHEEAn?utm_source=openai&amp;utm_medium=chatgpt&amp;go=1&amp;nap_web=1&amp;request_id=43b71129-c275-43b9-9b6f-be79c5e0eaf4" target="_blank" rel="noopener noreferrer">Listen on Spotify</a></div>
+        </article>
+        <article class="release">
+          <button class="artwork-button" type="button" data-video="OcGxYPDovKs" data-title="Correctly | Official audio" aria-label="Play Correctly by Enemi">
+            <img src="assets/correctly.png" alt="Correctly single artwork" width="940" height="950" loading="lazy">
+            <span class="artwork-tag">Single</span><span class="play-button" aria-hidden="true">▶</span>
+          </button>
+          <div class="release-info"><div><h3>Correctly</h3><p>Enemi</p></div><a class="text-link" href="https://open.spotify.com/track/6ORhARsioOUqOn9kavcJbo?utm_source=openai&amp;utm_medium=chatgpt&amp;go=1&amp;nap_web=1&amp;request_id=590ac837-32d1-4cdb-951e-97489e50551e" target="_blank" rel="noopener noreferrer">Listen on Spotify</a></div>
+        </article>
+        <article class="release">
+          <button class="artwork-button" type="button" data-spotify="5i1XTne2UG1C5Qf5QTag8R" data-title="Here | Enemi" aria-label="Play Here by Enemi on Spotify">
+            <img src="assets/here.webp" alt="Here single artwork, featuring hand-drawn Enemi logos on notebook paper" width="1140" height="1152" loading="lazy">
+            <span class="artwork-tag">Single</span><span class="play-button" aria-hidden="true">▶</span>
+          </button>
+          <div class="release-info"><div><h3>Here</h3><p>Enemi</p></div><a class="text-link" href="https://open.spotify.com/track/5i1XTne2UG1C5Qf5QTag8R?si=3e5751f7500e4164" target="_blank" rel="noopener noreferrer">Listen on Spotify</a></div>
+        </article>
+      </div>
+      <div class="platform-strip"><div class="platform-links"><a href="https://open.spotify.com/artist/0wmBODiIk0H3S6XEgerURt" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://music.apple.com/us/artist/enemi/1868978671" target="_blank" rel="noopener noreferrer">Apple Music</a><a href="https://www.youtube.com/@TheEnemiOfficial" target="_blank" rel="noopener noreferrer">YouTube</a><button class="text-link" type="button" id="spotify-toggle" aria-expanded="false" aria-controls="spotify-player">Play here</button></div></div>
+      <div class="spotify-panel" id="spotify-player" hidden><div id="spotify-mount"></div><p class="embed-note">Having trouble with the player? <a href="https://open.spotify.com/artist/0wmBODiIk0H3S6XEgerURt" target="_blank" rel="noopener noreferrer">Open Spotify</a>.</p></div>
+    </section>
+
+    <section class="live-feature" id="live" aria-labelledby="backyard-title">
+      <img src="assets/backyard-crowd.jpg" alt="A crowd watching Enemi under the string lights at Backyard Sessions" width="1152" height="648" loading="lazy">
+      <div class="live-shade"></div>
+      <div class="live-copy section-wrap backyard-layout">
+        <div class="backyard-copy"><p class="eyebrow">Enemi, live</p><h2 id="backyard-title">See you in<br>the backyard.</h2><p>Our own space. Our own shows.<br>A room full of people who came for the music.</p><a class="button button-solid" href="#live-videos">Watch performances</a></div>
+        <button class="backyard-poster" type="button" data-photo="assets/backyard-sessions-vol-2.webp" data-caption="Backyard Sessions Vol. 2 · November 7, 2026" aria-label="Enlarge the Backyard Sessions Vol. 2 poster">
+          <img src="assets/backyard-sessions-vol-2.webp" alt="Backyard Sessions Vol. 2 event poster from November 7, 2026, featuring Enemi and other performers" width="678" height="870" loading="lazy">
+        </button>
+      </div>
+      <span class="photo-caption">Backyard Sessions · Monrovia, CA</span>
+    </section>
+
+    <section class="live-section section-wrap" id="live-videos" aria-labelledby="live-title">
+      <div class="section-heading"><h2 id="live-title">Live</h2></div>
+      <div class="live-video-grid">
+        <article class="live-video">
+          <div class="video-frame">
+            <video controls playsinline preload="none" data-hls="assets/videos/tough-guy/index.m3u8" poster="assets/videos/tough-guy-poster.jpg" aria-label="Tough Guy by Enemi">
+              <a href="assets/videos/tough-guy/index.m3u8">Watch Tough Guy</a>
+            </video>
+            <button class="video-start" type="button" aria-label="Play Tough Guy"><span aria-hidden="true">▶</span> Play</button>
+          </div>
+          <div class="video-caption"><h3>Tough Guy <span>(unreleased)</span></h3></div>
+        </article>
+        <article class="live-video">
+          <div class="video-frame">
+            <video controls playsinline preload="none" data-hls="assets/videos/my-lover/index.m3u8" poster="assets/videos/my-lover-poster.jpg" aria-label="My Lover by Enemi">
+              <a href="assets/videos/my-lover/index.m3u8">Watch My Lover</a>
+            </video>
+            <button class="video-start" type="button" aria-label="Play My Lover"><span aria-hidden="true">▶</span> Play</button>
+          </div>
+          <div class="video-caption"><h3>My Lover <span>(unreleased)</span></h3></div>
+        </article>
+        <article class="live-video">
+          <div class="video-frame">
+            <video controls playsinline preload="none" data-hls="assets/videos/enemi-jam/index.m3u8" poster="assets/videos/enemi-jam-poster.jpg" aria-label="Enemi Live @ Lounge Act (usc) by Enemi">
+              <a href="assets/videos/enemi-jam/index.m3u8">Watch Enemi Live @ Lounge Act (usc)</a>
+            </video>
+            <button class="video-start" type="button" aria-label="Play Enemi Live @ Lounge Act (usc)"><span aria-hidden="true">▶</span> Play</button>
+          </div>
+          <div class="video-caption"><h3>Enemi Live @ Lounge Act (usc)</h3></div>
+        </article>
+        <article class="live-video">
+          <div class="video-frame">
+            <video controls playsinline preload="none" data-hls="assets/videos/fall-down-into-me/index.m3u8" poster="assets/videos/fall-down-into-me-poster.jpg" aria-label="Fall Down Into Me by Enemi">
+              <a href="assets/videos/fall-down-into-me/index.m3u8">Watch Fall Down Into Me</a>
+            </video>
+            <button class="video-start" type="button" aria-label="Play Fall Down Into Me"><span aria-hidden="true">▶</span> Play</button>
+          </div>
+          <div class="video-caption"><h3>Fall Down Into Me</h3></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="about" aria-labelledby="about-title">
+      <div class="about-image"><img src="assets/band-portrait.jpg" alt="The four members of Enemi together in front of a graffiti-covered truck" width="2074" height="1383" loading="lazy"></div>
+      <div class="about-copy"><h2 id="about-title">Who is Enemi?</h2><p>Enemi is a four-member alternative band from Monrovia, California. The members grew up writing songs together.</p><p>Their music blends alternative rock, R&B, and experimental sounds, with influences including Dominic Fike, Red Hot Chili Peppers, and BROCKHAMPTON.</p><p>The band also produces and performs Backyard Sessions, a show series in their own backyard.</p></div>
+    </section>
+
+    <section class="gallery section-wrap" aria-label="Enemi photo gallery">
+      <div class="gallery-topline"><p class="eyebrow">Photos</p></div>
+      <div class="photo-grid">
+        <button class="gallery-item" type="button" data-photo="assets/live-wide.jpg" data-caption="Enemi live at Backyard Sessions" aria-label="Enlarge photo of Enemi live at Backyard Sessions"><img src="assets/live-wide.jpg" alt="Enemi playing under warm string lights" width="1152" height="768" loading="lazy"></button>
+        <button class="gallery-item portrait" type="button" data-photo="assets/live-portrait.jpg" data-caption="A moment from Backyard Sessions" aria-label="Enlarge a moment from Backyard Sessions"><img src="assets/live-portrait.jpg" alt="Enemi's guitarist and vocalist performing" width="615" height="1092" loading="lazy"></button>
+        <button class="gallery-item" type="button" data-photo="assets/band-backstage.jpg" data-caption="Enemi together off stage" aria-label="Enlarge photo of the band together"><img src="assets/band-backstage.jpg" alt="The four members of Enemi hanging out together" width="1024" height="768" loading="lazy"></button>
+        <button class="gallery-item" type="button" data-photo="assets/band-truck-01.webp" data-caption="The four members of Enemi together in front of a graffiti-covered truck" aria-label="Enlarge photo: The four members of Enemi together in front of a graffiti-covered truck"><img src="assets/band-truck-01.webp" alt="The four members of Enemi together in front of a graffiti-covered truck" width="2048" height="1365" loading="lazy"></button>
+        <button class="gallery-item" type="button" data-photo="assets/band-night-street.webp" data-caption="Enemi together on a street at night" aria-label="Enlarge photo: Enemi together on a street at night"><img src="assets/band-night-street.webp" alt="Enemi together on a street at night" width="1365" height="2048" loading="lazy"></button>
+        <button class="gallery-item" type="button" data-photo="assets/band-truck-02.webp" data-caption="Enemi standing together beside a truck covered in horse artwork and graffiti" aria-label="Enlarge photo: Enemi standing together beside a truck covered in horse artwork and graffiti"><img src="assets/band-truck-02.webp" alt="Enemi standing together beside a truck covered in horse artwork and graffiti" width="2048" height="1365" loading="lazy"></button>
+      </div>
+    </section>
+
+    <section class="shows section-wrap" id="shows" aria-labelledby="shows-title"><div><h2 id="shows-title">Shows</h2></div><div class="shows-copy"><p>Follow us on Instagram for show announcements, new music, and everything happening with the band.</p><a class="button button-outline" href="https://www.instagram.com/en3mi_/" target="_blank" rel="noopener noreferrer">Follow @en3mi_</a><a class="text-link booking-link" href="mailto:enemi.mgmt@gmail.com?subject=Enemi%20booking%20inquiry">Bring Enemi to your stage</a></div></section>
+
+    <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div class="contact-details"><a class="contact-email" href="mailto:enemi.mgmt@gmail.com">enemi.mgmt@gmail.com</a><p>Management · Zakai Kramer</p><div class="contact-actions"><a class="button button-dark" href="mailto:enemi.mgmt@gmail.com?subject=Enemi%20booking%20inquiry">Get in touch</a><a class="text-link" href="assets/Enemi-EPK.pdf" download="Enemi-EPK.pdf">Download the EPK <span class="file-label">PDF</span></a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap"><a class="brand" href="#home" aria-label="Back to Enemi home"><img src="assets/enemi-logo.png" alt="Enemi" width="582" height="244" loading="lazy"></a><div class="footer-socials"><a href="https://www.instagram.com/en3mi_/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@en3mii" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.youtube.com/@TheEnemiOfficial" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://open.spotify.com/artist/0wmBODiIk0H3S6XEgerURt" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://music.apple.com/us/artist/enemi/1868978671" target="_blank" rel="noopener noreferrer">Apple Music</a></div><div class="footer-bottom"><span>Monrovia, California</span><span>© <span id="copyright-year">2026</span> Enemi</span><a href="#home">Back to top</a></div></footer>
+
+  <dialog id="media-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><h2 id="dialog-title">Enemi</h2><button class="dialog-close" type="button" aria-label="Close media">Close <span aria-hidden="true">×</span></button></div><div id="media-content"></div><p id="media-fallback"></p></dialog>
+</body>
+</html>
